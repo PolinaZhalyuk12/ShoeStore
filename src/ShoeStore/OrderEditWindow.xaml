@@ -3,7 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Style="{StaticResource WindowStyle}"
         Icon="Images/icon.ico"
-        Title="ВелосипедДрайв — Заказ"
+        Title="Магазин обуви — Заказ"
         Height="720" Width="720" MinHeight="620"
         WindowStartupLocation="CenterOwner">
     <Grid>
